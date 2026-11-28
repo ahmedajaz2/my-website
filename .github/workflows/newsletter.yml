@@ -41,17 +41,27 @@ jobs:
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
         run: |
-          case "${{ inputs.action }}" in
-            check-key) python scripts/notify_new_posts.py --check-key ;;
-            send-new)  python scripts/notify_new_posts.py ;;
-            *)         python scripts/notify_new_posts.py --dry-run ;;
-          esac
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            case "${{ inputs.action }}" in
+              check-key) python scripts/notify_new_posts.py --check-key ;;
+              send-new)  python scripts/notify_new_posts.py ;;
+              *)         python scripts/notify_new_posts.py --dry-run ;;
+            esac
+          else
+            # push and schedule runs always send for real
+            python scripts/notify_new_posts.py
+          fi
 
       - name: Commit updated state
-        if: ${{ inputs.action != 'dry-run' && inputs.action != 'check-key' }}
+        if: ${{ github.event_name != 'workflow_dispatch' || (inputs.action != 'dry-run' && inputs.action != 'check-key') }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add scripts/newsletter-state.json
-          git diff --cached --quiet || git commit -m "Update newsletter sent state [skip ci]"
-          git push
+          if git diff --cached --quiet; then
+            echo "State unchanged, nothing to commit."
+          else
+            git commit -m "Update newsletter sent state [skip ci]"
+            git pull --rebase origin main
+            git push
+          fi
