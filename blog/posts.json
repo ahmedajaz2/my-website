@@ -82,5 +82,12 @@
     "url": "/blog/sspr-sms-voice-retirement",
     "published": "November 4, 2026",
     "icon": "📱"
+  },
+  {
+    "title": "The Passkey Prompt Won't Save Everyone",
+    "description": "Microsoft's MC1540327 flags a nastier SMS/voice retirement trap: users in sessions that don't support passkeys can't even register one - they get blocked at sign-in. Who is affected and what to do before Feb 1, 2027.",
+    "url": "/blog/passkey-session-trap",
+    "published": "November 27, 2026",
+    "icon": "🚫"
   }
 ]
