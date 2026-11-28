@@ -5,7 +5,7 @@
     <link>https://ahmedajaz.com</link>
     <description>Practical notes on Entra ID, identity governance, cloud security, and automation.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 09 Oct 2026 05:50:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 19:49:46 GMT</lastBuildDate>
     <item>
       <title>Modernizing IAM with Entra ID</title>
       <link>https://ahmedajaz.com/blog/entra-id-case-study</link>
@@ -63,11 +63,39 @@
       <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>What's New in Entra ID Governance</title>
+      <title>What&#x27;s New in Entra ID Governance</title>
       <link>https://ahmedajaz.com/blog/entra-id-governance-changes</link>
       <guid isPermaLink="true">https://ahmedajaz.com/blog/entra-id-governance-changes</guid>
-      <description>A practitioner's rundown of the Entra ID governance changes that shipped between June and October 2026 — user-centric access reviews, tenant governance, lifecycle workflow upgrades, hard-match hardening, guest billing enforcement, and what's coming for AI agent identities — plus what to do about each one.</description>
+      <description>A practitioner&#x27;s rundown of the Entra ID governance changes that shipped between June and October 2026 — user-centric access reviews, tenant governance, lifecycle workflow upgrades, hard-match hardening, guest billing enforcement, and what&#x27;s coming for AI agent identities — plus what to do about each one.</description>
       <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Identity Security for AI Agents</title>
+      <link>https://ahmedajaz.com/blog/ai-agent-identity</link>
+      <guid isPermaLink="true">https://ahmedajaz.com/blog/ai-agent-identity</guid>
+      <description>AI agents are the fastest-growing identities in your environment — and most teams cannot inventory them. The identity-first playbook: unique agent identities, least privilege, lifecycle governance, and audit that actually works.</description>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Blocking Nested Security Groups in Entra ID</title>
+      <link>https://ahmedajaz.com/blog/security-group-nesting-block</link>
+      <guid isPermaLink="true">https://ahmedajaz.com/blog/security-group-nesting-block</guid>
+      <description>Nested security groups hide who really has access. Entra ID’s new disableNesting property blocks group-in-group membership - why it is a much-needed fix and how to use it.</description>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SMS and Voice Are Leaving Password Reset Too</title>
+      <link>https://ahmedajaz.com/blog/sspr-sms-voice-retirement</link>
+      <guid isPermaLink="true">https://ahmedajaz.com/blog/sspr-sms-voice-retirement</guid>
+      <description>Microsoft is retiring SMS and voice for password reset too - with a 50-day transition after Feb 1, 2027. Why passkeys alone will not save your users, and what to do before the clock runs out.</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Passkey Prompt Won&#x27;t Save Everyone</title>
+      <link>https://ahmedajaz.com/blog/passkey-session-trap</link>
+      <guid isPermaLink="true">https://ahmedajaz.com/blog/passkey-session-trap</guid>
+      <description>Microsoft&#x27;s MC1540327 flags a nastier SMS/voice retirement trap: users in sessions that don&#x27;t support passkeys can&#x27;t even register one - they get blocked at sign-in. Who is affected and what to do before Feb 1, 2027.</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
