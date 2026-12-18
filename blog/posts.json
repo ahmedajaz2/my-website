@@ -89,5 +89,12 @@
     "url": "/blog/passkey-session-trap",
     "published": "November 27, 2026",
     "icon": "🚫"
+  },
+  {
+    "title": "SMS and Voice Are Moving Down the MFA List",
+    "description": "MC1587344 rolls out through December 2026: users with a stronger method registered see it first at MFA, and SMS/voice move under 'Show more verification methods.' What changes, what does not, and the help desk brief to send now.",
+    "url": "/blog/sms-voice-mfa-order",
+    "published": "December 17, 2026",
+    "icon": "📲"
   }
 ]
