@@ -5,7 +5,7 @@
     <link>https://ahmedajaz.com</link>
     <description>Practical notes on Entra ID, identity governance, cloud security, and automation.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 19:49:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:25:40 GMT</lastBuildDate>
     <item>
       <title>Modernizing IAM with Entra ID</title>
       <link>https://ahmedajaz.com/blog/entra-id-case-study</link>
@@ -96,6 +96,13 @@
       <guid isPermaLink="true">https://ahmedajaz.com/blog/passkey-session-trap</guid>
       <description>Microsoft&#x27;s MC1540327 flags a nastier SMS/voice retirement trap: users in sessions that don&#x27;t support passkeys can&#x27;t even register one - they get blocked at sign-in. Who is affected and what to do before Feb 1, 2027.</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SMS and Voice Are Moving Down the MFA List</title>
+      <link>https://ahmedajaz.com/blog/sms-voice-mfa-order</link>
+      <guid isPermaLink="true">https://ahmedajaz.com/blog/sms-voice-mfa-order</guid>
+      <description>MC1587344 rolls out through December 2026: users with a stronger method registered see it first at MFA, and SMS/voice move under 'Show more verification methods.' What changes, what does not, and the help desk brief to send now.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
